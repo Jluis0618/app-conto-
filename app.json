@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Toolbox App",
+    "slug": "toolbox-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/1707738126721.jpg",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/1707738126721.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/1707738126721.jpg",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
